@@ -1,0 +1,53 @@
+.main{ 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; 
+
+
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 450px;  
+  width: 400px;
+  box-shadow: 0 0 10px rgba(0, 90, 100, 0.6);
+  border-radius: 10px;
+
+  
+  
+}
+
+.img {
+
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+border: 3px solid #b4dba4;
+  margin-bottom: 20px;
+}
+.btn {
+  background-color: #b3d6a5;
+ border: none;
+  color: white;
+  border-radius: 20px;
+  width: 90px;  
+  height: 40px;
+  font-weight: 700;
+  
+  
+}
+
+p{
+  
+  font-size: 14px;
+  color: #9fa19e;
+  font-weight: 600;
+  text-align: center;
+}
+
+  
